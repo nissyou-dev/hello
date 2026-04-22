@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>はじめてのページ</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f0f4f8;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 40px 60px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1 { color: #2d6a4f; }
+    p  { color: #555; font-size: 1.1rem; }
+    button {
+      margin-top: 20px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      background-color: #2d6a4f;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover { background-color: #1b4332; }
+    #message { margin-top: 16px; color: #2d6a4f; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>こんにちは！</h1>
+    <p>はじめてのWebページです。</p>
+    <p>ここを自由に書き換えてみましょう。</p>
+    <button onclick="document.getElementById('message').textContent='ボタンが押されました！'">
+      押してみる
+    </button>
+    <p id="message"></p>
+  </div>
+</body>
+</html>
